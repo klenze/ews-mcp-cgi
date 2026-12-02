@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+/.htaccess
+/.htpasswd
+.claude/
+.mcp.json
+config/mcp_secret
+config/ews_credentials
+config/observed_state.json
+config/*.lock
+config/*.tmp
+config/proxy
+logs/*.log
+cache/*.json
+cache/*.tmp
+caldav/.htpasswd
+caldav/.htaccess
